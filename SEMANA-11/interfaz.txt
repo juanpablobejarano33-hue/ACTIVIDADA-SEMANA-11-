@@ -1,0 +1,16 @@
+================================================
+ INTERFAZ DE USUARIO - PLATAFORMA COMUNITARIA
+================================================
+
+La interfaz se organiza en tres bloques funcionales claros, manteniendo un diseño limpio y 
+accesible para cualquier miembro de la comunidad.
+En la parte superior se encuentra la barra de navegación, que incluye el nombre de 
+la plataforma, un enlace al inicio y, si el usuario ha iniciado sesión, su nombre de perfil (sin mostrar correo ni datos personales). Justo debajo, se ubica el formulario para crear una nueva causa, compuesto por campos de texto para el título, un área para la descripción, un selector de fecha opcional y un botón destacado de "Publicar causa". Este formulario solo es visible para usuarios autenticados; los visitantes ven un mensaje animándolos a registrarse.
+El área principal de la página muestra un listado de todas las causas disponibles, ordenadas 
+de más reciente a más antigua. Cada causa se presenta en una tarjeta individual que contiene el título en negrita, la descripción abreviada, la fecha de publicación y el nombre del creador (sin revelar su correo ni otros datos). En la parte inferior de cada tarjeta, hay un contador numérico que indica los apoyos recibidos y, a su lado, un botón con el texto "Apoyar" (que solo aparece si el usuario ha iniciado sesión; de lo contrario, se muestra un mensaje de "Inicia sesión para apoyar"). Al hacer clic en "Apoyar", el contador se incrementa en tiempo real sin recargar la página, ofreciendo una experiencia ágil.
+La interfaz incluye además un buscador sencillo y un filtro por estado (activa, en progreso, finalizada) 
+para facilitar la navegación. En ningún momento se exponen datos sensibles como emails, números de teléfono, 
+direcciones o contraseñas; la identidad de los usuarios se limita a su nombre público elegido.
+El diseño prioriza la legibilidad, con tipografía amplia y colores de alto contraste, 
+asegurando que cualquier persona pueda entender de un vistazo el propósito de cada causa 
+y participar de forma segura y transparente.

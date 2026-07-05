@@ -1,0 +1,19 @@
+================================================
+ AUTENTICACIÓN Y SEGURIDAD EN LA PLATAFORMA
+================================================
+
+El login es el proceso mediante el cual la aplicación verifica la identidad de un usuario 
+a través de credenciales (como email y contraseña) y, tras validarlas, genera una sesión o 
+un token que permite mantener su identidad mientras navega. Este mecanismo es fundamental 
+porque no todos los recursos de la plataforma deben estar disponibles para visitantes anónimos, ya que muchas funciones implican crear, modificar o eliminar información que pertenece 
+a personas concretas. Por eso, ciertas rutas deben estar protegidas: aquellas que exponen 
+paneles de administración, registros internos de actividad, listados de participantes, 
+o que permiten ejecutar acciones como editar una causa o eliminar un apoyo, ya que su acceso 
+sin restricciones podría derivar en suplantación de identidad, 
+vandalismo de datos o violación de la privacidad. Como regla general, nunca debe exponerse 
+públicamente información sensible como contraseñas (ni siquiera hasheadas), números de documento
+s de identidad, teléfonos personales, direcciones físicas o de correo, tokens de recuperación,
+claves de API internas, ni ningún dato que permita localizar o suplantar a un miembro de 
+la comunidad sin su consentimiento explícito. Tampoco deben ser públicos 
+los metadatos que revelen patrones de comportamiento (horarios de conexión, 
+ubicaciones precisas) ni las comunicaciones privadas entre usuarios.

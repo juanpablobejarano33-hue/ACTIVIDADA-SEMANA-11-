@@ -1,0 +1,20 @@
+================================================
+ REFLEXIÓN SEMANA 11 - PARTICIPACIÓN CIUDADANA Y TECNOLOGÍA
+================================================
+
+Una plataforma tecnológica que promueve participación ciudadana debe contar con base de datos
+porque es el único modo de almacenar de forma estructurada y permanente las causas, 
+los apoyos y los perfiles de los usuarios, permitiendo consultar históricos, 
+generar estadísticas y dar seguimiento a cada iniciativa sin perder información en el tiempo.
+La autenticación de usuarios es imprescindible para garantizar que cada acción 
+(crear una causa, apoyar, comentar) sea atribuible a una persona real y verificada, 
+evitando suplantaciones, votos múltiples o spam que distorsionen la voluntad colectiva. 
+La protección de la información, por su parte, no es un lujo sino un derecho: 
+los participantes confían sus datos personales (nombres, correos, ubicaciones) 
+con la expectativa de que no serán expuestos, vendidos ni utilizados para fines ajenos a 
+la comunidad. Sin estas tres capas, la plataforma sería frágil, poco confiable y 
+fácilmente manipulable; en cambio, con ellas se construye un espacio donde la transparencia
+y la rendición de cuentas son posibles, porque cada respaldo queda registrado de forma 
+auditable y cada usuario sabe que su identidad está resguardada. Además, 
+una base de datos bien diseñada permite escalar el proyecto a medida que crece la comunidad, 
+mientras que la autenticación robusta y la protección de datos generan la confianza necesaria para que más personas se animen a participar, sabiendo que su voz y su privacidad son valoradas por igual.

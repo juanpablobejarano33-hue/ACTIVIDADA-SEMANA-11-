@@ -1,0 +1,46 @@
+================================================
+ MODELO DE DATOS - PLATAFORMA COMUNITARIA
+================================================
+
+Entidad: Usuario
+
+Campos principales:
+- id (identificador único)
+- nombre_completo
+- email (único para login)
+- contraseña_hash (almacenada de forma segura)
+- fecha_registro
+- ciudad (opcional)
+- biografia (opcional)
+
+Propósito:
+Gestionar los perfiles de los miembros de la comunidad. Permite autenticarlos en la plataforma, conocer quién crea cada causa y quién ofrece apoyos, facilitando la trazabilidad y la construcción de confianza entre los usuarios.
+
+
+Entidad: Causa
+
+Campos principales:
+- id (identificador único)
+- titulo
+- descripcion (detalle del problema o iniciativa)
+- fecha_creacion
+- usuario_id (referencia al creador de la causa)
+- estado (activa, en progreso, finalizada)
+- ubicacion (opcional)
+
+Propósito:
+Guardar las causas comunitarias que serán visibles en la plataforma. Centraliza la información de cada iniciativa para que los usuarios puedan conocerla, difundirla y decidir si desean participar activamente en ella.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id (identificador único)
+- causa_id (referencia a la causa apoyada)
+- usuario_id (referencia al usuario que apoya)
+- fecha_apoyo
+- tipo_apoyo (firma, donación monetaria, voluntariado, difusión)
+- comentario (opcional, mensaje de ánimo o sugerencia)
+
+Propósito:
+Registrar cada acción de apoyo que recibe una causa por parte de los usuarios. Permite hacer seguimiento cuantitativo y cualitativo de la participación ciudadana, medir el impacto de cada causa y mostrar en tiempo real el respaldo que tiene cada iniciativa dentro de la comunidad.
